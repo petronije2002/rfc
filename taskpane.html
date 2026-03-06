@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFC Document Fields</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1.1/hosted/office.js"></script>
+  <script src="taskpane.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    h2 {
+      color: #1e3a5f;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 6px;
+    }
+    select, input[type="date"] {
+      width: 100%;
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      background: white;
+    }
+    select:focus, input[type="date"]:focus {
+      outline: none;
+      border-color: #1e3a5f;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #1e3a5f;
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    button:hover {
+      background: #2a5298;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 13px;
+      padding: 8px;
+      border-radius: 4px;
+      display: none;
+    }
+    #status.success {
+      background: #e6f4ea;
+      color: #2e7d32;
+      display: block;
+    }
+    #status.error {
+      background: #fdecea;
+      color: #c62828;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h2>RFC Document Fields</h2>
+
+  <div class="field">
+    <label>Versie</label>
+    <select id="versie">
+      <option value="v01">v01</option>
+      <option value="v02">v02</option>
+      <option value="v03">v03</option>
+      <option value="v1">v1</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label>Datum</label>
+    <input type="date" id="datum"/>
+  </div>
+
+  <button id="updateBtn">Toepassen</button>
+  <div id="status"></div>
+</body>
+</html>
